@@ -4,8 +4,6 @@ Entregável 4 de **Desenvolvimento de Interfaces Dinâmicas e Reativas**, feito 
 
 Planner com componentes que **compartilham estado pelo pai** e usam **`useEffect`** para efeitos colaterais: o título da aba muda com as metas pendentes e um cronômetro de foco conta o tempo de estudo.
 
-> **Trabalho em dupla:** este entregável é complementar ao de **Gabriel Januth Souza**. Como o professor pediu, fizemos a atividade em dupla e cada um construiu a própria versão, com tema, dados e identidade visual diferentes (aqui, tudo em turquesa).
-
 ## Como rodar
 
 ```bash
